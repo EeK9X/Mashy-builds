@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example drawing for Grippy's "Import art...": top edge, seen from above
+     (front of the controller facing down). RB and RT are on the left. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="624">
+  <g transform="scale(2)" fill="#1E2128" stroke="#A3A9B5" stroke-width="0.8">
+    <path fill="#262A32" stroke-width="1" d="M 30 200 C 30 150 90 120 240 120 S 450 150 450 200 L 450 220 Q 240 250 30 220 Z"/>
+    <path id="RB" d="M 70 150 Q 120 128 190 126 L 196 150 Q 130 152 76 170 Z"/>
+    <path id="LB" d="M 410 150 Q 360 128 290 126 L 284 150 Q 350 152 404 170 Z"/>
+    <path id="RT" d="M 90 120 C 100 80 160 70 190 80 L 186 124 Q 140 124 96 136 Z"/>
+    <path id="LT" d="M 390 120 C 380 80 320 70 290 80 L 294 124 Q 340 124 384 136 Z"/>
+    <rect id="R5" x="150" y="190" width="30" height="16" rx="5"/>
+    <rect id="L5" x="300" y="190" width="30" height="16" rx="5"/>
+    <polyline fill="none" stroke="#5D6575" points="210,200 240,196 270,200"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example drawing for Grippy's "Import art...": a generic controller, front view.
+     Shapes whose id is a Grippy input name light up when that input is pressed. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" width="480" height="312">
+  <defs>
+    <style>
+      .body { fill: #262A32; stroke: #A3A9B5; stroke-width: 2; stroke-linejoin: round; }
+      .btn  { fill: #1E2128; stroke: #A3A9B5; stroke-width: 1.6; }
+      .seam { fill: none; stroke: #5D6575; stroke-width: 1; stroke-linecap: round; }
+    </style>
+  </defs>
+  <!-- triggers and bumpers peek over the top edge -->
+  <rect id="LT" class="btn" x="100" y="30" width="70" height="22" rx="8"/>
+  <rect id="RT" class="btn" x="310" y="30" width="70" height="22" rx="8"/>
+  <polygon id="LB" class="btn" points="96,60 176,50 188,66 100,76"/>
+  <polygon id="RB" class="btn" points="384,60 304,50 292,66 380,76"/>
+  <path class="body" d="M 240 70 C 300 70 330 58 360 56 C 410 52 440 80 452 130 C 466 190 474 250 450 282
+    C 430 306 392 300 372 270 C 356 246 340 232 300 232 A 400 400 0 0 1 180 232
+    C 140 232 124 246 108 270 C 88 300 50 306 30 282 C 6 250 14 190 28 130 C 40 80 70 52 120 56
+    C 150 58 180 70 240 70 Z"/>
+  <polyline class="seam" points="60,250 80,262 100,256"/>
+  <polyline class="seam" points="420,250 400,262 380,256"/>
+  <line class="seam" x1="40" y1="200" x2="52" y2="230"/>
+  <line class="seam" x1="440" y1="200" x2="428" y2="230"/>
+  <!-- sticks: outer ring plus cap, grouped under one id -->
+  <g id="LS">
+    <circle class="btn" cx="150" cy="118" r="28"/>
+    <circle class="btn" cx="150" cy="118" r="17"/>
+  </g>
+  <g id="RS" transform="translate(302 184)">
+    <circle class="btn" cx="0" cy="0" r="28"/>
+    <circle class="btn" cx="0" cy="0" r="17"/>
+  </g>
+  <!-- D-pad: one shape per direction -->
+  <rect id="UP" class="btn" x="169" y="156" width="18" height="22" rx="3"/>
+  <rect id="DOWN" class="btn" x="169" y="190" width="18" height="22" rx="3"/>
+  <rect id="LEFT" class="btn" x="150" y="175" width="22" height="18" rx="3"/>
+  <rect id="RIGHT" class="btn" x="184" y="175" width="22" height="18" rx="3"/>
+  <!-- face buttons -->
+  <circle id="Y" class="btn" cx="340" cy="94" r="12"/>
+  <circle id="X" class="btn" cx="316" cy="118" r="12"/>
+  <circle id="B" class="btn" cx="364" cy="118" r="12"/>
+  <circle id="A" class="btn" cx="340" cy="142" r="12"/>
+  <!-- middle -->
+  <circle id="GUIDE" class="btn" cx="240" cy="100" r="14"/>
+  <rect id="VIEW" class="btn" x="196" y="124" width="20" height="12" rx="6"/>
+  <rect id="MENU" class="btn" x="264" y="124" width="20" height="12" rx="6"/>
+  <rect id="SHARE" class="btn" x="232" y="134" width="16" height="10" rx="3"/>
+  <rect id="TOUCH" class="btn" x="214" y="150" width="52" height="26" rx="6"/>
+  <ellipse id="MUTE" class="btn" cx="240" cy="188" rx="9" ry="4"/>
+  <circle id="MODE" class="btn" cx="240" cy="206" r="6"/>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example drawing for Grippy's "Import art...": back view. Seen from behind, the
+     controller's right side is on the left of the picture. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312">
+  <path style="fill:#262A32;stroke:#A3A9B5;stroke-width:2;stroke-linejoin:round"
+        d="M240 70c60 0 90-12 120-14 50-4 80 24 92 74 14 60 22 120-2 152-20 24-58 18-78-12-16-24-32-38-72-38H180
+           c-40 0-56 14-72 38-20 30-58 36-78 12-24-32-16-92-2-152 12-50 42-78 92-74 30 2 60 14 120 14z"/>
+  <!-- left side of the controller = right side of the picture -->
+  <g style="fill:#1E2128;stroke:#A3A9B5;stroke-width:1.6">
+    <rect id="LT" x="310" y="30" width="70" height="22" rx="8"/>
+    <polygon id="LB" points="384,60 304,50 292,66 380,76"/>
+    <path id="L4" d="M 330 150 q 30 -10 50 10 t 10 60 q -20 20 -45 5 z"/>
+    <path id="L5" d="M 300 120 h 40 v 18 h -40 Z"/>
+  </g>
+  <!-- the right side is the same shapes, mirrored -->
+  <g transform="matrix(-1 0 0 1 480 0)" style="fill:#1E2128;stroke:#A3A9B5;stroke-width:1.6">
+    <rect id="RT" x="310" y="30" width="70" height="22" rx="8"/>
+    <polygon id="RB" points="384,60 304,50 292,66 380,76"/>
+    <path id="R4" d="M 330 150 q 30 -10 50 10 t 10 60 q -20 20 -45 5 z"/>
+    <path id="R5" d="M 300 120 h 40 v 18 h -40 Z"/>
+  </g>
+  <ellipse cx="240" cy="160" rx="40" ry="16" style="fill:none;stroke:#5D6575;stroke-width:1;stroke-dasharray:3 3"/>
+</svg>

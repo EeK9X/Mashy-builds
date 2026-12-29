@@ -1,6 +1,6 @@
 {
-  "version": "3.15.1",
-  "notes": "If Grippy shares a folder with another program, it no longer touches that program's files. A volume shortcut you hold down stops while you record buttons for a new shortcut.",
-  "zip": "Grippy-3.15.1-portable.zip",
-  "sha256": "f0b87b81f72756cdf090b476ae50f1e26b40ca3c1d7aaec58a6e9dc2bfdc393c"
+  "version": "3.16.0",
+  "notes": "Shorter texts, a Guide link, and a Credits line with the license texts.",
+  "zip": "Grippy-3.16.0-portable.zip",
+  "sha256": "4e3e7f1b72a1207952675877f0c9ff2e67adc6da24f495e8e1895100e3fa1a85"
 }
