@@ -1,6 +1,6 @@
 {
-  "version": "3.16.0",
-  "notes": "Shorter texts, a Guide link, and a Credits line with the license texts.",
-  "zip": "Grippy-3.16.0-portable.zip",
-  "sha256": "4e3e7f1b72a1207952675877f0c9ff2e67adc6da24f495e8e1895100e3fa1a85"
+  "version": "3.17.0",
+  "notes": "Grippy is now called Mashy, with a new icon and several bug fixes.",
+  "zip": "Mashy-3.17.0-portable.zip",
+  "sha256": "478c9b78c6118eaf95f41575fd52a0a34cba8eb12076f4355a73513b5556e709"
 }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Example drawing for Grippy's "Import art...": a generic controller, front view.
-     Shapes whose id is a Grippy input name light up when that input is pressed. -->
+<!-- Example drawing for Mashy's "Import art...": a generic controller, front view.
+     Shapes whose id is a Mashy input name light up when that input is pressed. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 312" width="480" height="312">
   <defs>
     <style>

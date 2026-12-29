@@ -1,17 +1,17 @@
 # Controller drawings (Import art)
 
-Grippy's Controller tab shows a drawing of your controller that lights up as you press buttons.
+Mashy's Controller tab shows a drawing of your controller that lights up as you press buttons.
 Built in are an Xbox Series drawing (used for every Xbox-type controller, including GameSir and
 other brands) and simple outlines for DualSense and DualShock 4.
 
 You can replace the drawing for any controller with your own: finished vector drawings in SVG
-format, one file per view. Grippy only shows them; there is no drawing or editing inside the app.
+format, one file per view. Mashy only shows them; there is no drawing or editing inside the app.
 Make or edit the files in any vector editor (Inkscape, Illustrator, Affinity Designer, Figma, ...).
 
 ## Importing
 
 Controller tab > **Import art...** takes either the SVG files or **one zip file** that holds them.
-Pick the controller it is for, then pick the zip (or the SVGs). Grippy unpacks a zip into a
+Pick the controller it is for, then pick the zip (or the SVGs). Mashy unpacks a zip into a
 temporary folder, uses the `.svg` files in it (also inside one folder in the zip), and deletes the
 temporary folder when it is done.
 
@@ -21,7 +21,7 @@ temporary folder when it is done.
 - Put the view in the file name, for example `mypad-front.svg`, `mypad-back.svg`, `mypad-top.svg`,
   `mypad-bottom.svg`.
   (A single file is always taken as the front.)
-- Any size. Grippy fits the drawing, centered, into its 480 x 312 picture area. Use the `viewBox`
+- Any size. Mashy fits the drawing, centered, into its 480 x 312 picture area. Use the `viewBox`
   to frame it; a 480 x 312 viewBox (`viewBox="0 0 480 312"`) maps 1:1.
 - The back view is seen from behind, so the controller's right side is on the left of the picture.
 - The top view is seen from above, the bottom view from below. A view without buttons is fine:
@@ -29,7 +29,7 @@ temporary folder when it is done.
 
 ## Button ids
 
-Give each button's shape an `id` that is Grippy's name for that input. When the input is pressed,
+Give each button's shape an `id` that is Mashy's name for that input. When the input is pressed,
 that shape lights up. Everything without such an id is drawn as plain drawing.
 
 | id | input | id | input |
@@ -44,14 +44,14 @@ that shape lights up. Everything without such an id is drawn as plain drawing.
 - Ids ignore upper and lower case (`ls` works).
 - Put the id on a group (`<g id="LS">...</g>`) when a button is made of several shapes.
 - **Sticks**: give `LS` / `RS` to the stick's outer ring (or a group around the whole stick).
-  Grippy draws the moving cap inside it and a dot that shows the stick position.
+  Mashy draws the moving cap inside it and a dot that shows the stick position.
 - **Triggers** fill with how far they are pulled.
 - Buttons Windows doesn't report for that controller are drawn with a dashed outline:
   `MODE`, `L4`, `R4`, `L5`, `R5` and `SHARE` always (Windows keeps the Share button to itself);
   `TOUCH` and `MUTE` except on PlayStation controllers. The PlayStation Create button is `VIEW`.
 - A button shape may be invisible (`fill="none" stroke="none"`) when the drawing around it already
-  shows the button: Grippy only needs its outline to light it up.
-- When a face button, Guide, View or Menu lights up, Grippy draws its symbol on top.
+  shows the button: Mashy only needs its outline to light it up.
+- When a face button, Guide, View or Menu lights up, Mashy draws its symbol on top.
 
 ## What is supported
 
@@ -63,13 +63,13 @@ Style: `fill`, `stroke`, `stroke-width`, `fill-opacity`, `stroke-opacity`, `opac
 `fill-rule`, `stroke-linecap`, `stroke-linejoin`, `display: none` and `visibility: hidden`, given
 as attributes, in `style="..."`, or as simple class rules (`.name { ... }`) in a `<style>` block.
 Colors: `#rgb`, `#rrggbb`, `#rrggbbaa`, `rgb()`, `rgba()`, common color names, `none`.
-`currentColor` is Grippy's line color.
+`currentColor` is Mashy's line color.
 
 Not supported (ignored): text (convert it to paths), embedded images, `use` / `symbol`, clipping
 and masks, filters, dashes. Gradients and patterns are drawn as a flat color.
 
-Grippy draws the file in its own colors. The window is dark, so draw light lines on a dark body.
-Grippy's built-in drawing uses `#262A32` for the body and `#A3A9B5` for lines, with 1.5 px lines
+Mashy draws the file in its own colors. The window is dark, so draw light lines on a dark body.
+Mashy's built-in drawing uses `#262A32` for the body and `#A3A9B5` for lines, with 1.5 px lines
 at 480 x 312.
 
 ## Example
@@ -102,19 +102,19 @@ A complete set with every id (front, back and top) is in [`art-example`](art-exa
 
 ## Importing
 
-1. Connect the controller and open Grippy's **Controller** tab.
+1. Connect the controller and open Mashy's **Controller** tab.
 2. Under **Drawing** (bottom right), click **Import art...**.
 3. Choose which controller the drawing is for. The connected one is first. For brands whose
    controller shows up with different ids in different modes, choose "Any ... controller".
 4. Select the files: hold Ctrl and click the front, back, top and bottom files, then click Open.
 
-Grippy checks every file first; if one can't be used it says why and changes nothing. It then copies
+Mashy checks every file first; if one can't be used it says why and changes nothing. It then copies
 the files into the app folder, at `Data\Art\<VID>_<PID>\front.svg` (and `back.svg`, `top.svg`,
 `bottom.svg`).
 `<VID>_<PID>` is the controller's USB id, for example `045E_0B12`; `0000` as the PID means any
 controller from that maker. Importing again for the same controller replaces the earlier set.
 
-When Grippy starts, or after an import, a matching folder replaces the built-in drawing: first the
+When Mashy starts, or after an import, a matching folder replaces the built-in drawing: first the
 exact id, then the maker's `0000` folder. Without a match, the built-in drawing is used.
 
 **Remove imported art** asks which imported drawing to remove and goes back to the built-in
